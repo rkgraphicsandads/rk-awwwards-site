@@ -1,9 +1,13 @@
-# RK Awwwards Style Website
+# RK Advertise Agency Website
 
-Modern interactive website inspired by Awwwards style.
+Modern animated portfolio website for RK Advertise Agency.
 
-## Files
+Services:
+- Meta Ads Management
+- Lead Generation
+- Ad Creative Design
+- Marketing Funnel Strategy
 
-index.html
-style.css
-script.js
+Contact:
+WhatsApp: 9898698302  
+Email: rksbizindia@gmail.com
